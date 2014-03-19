@@ -12,7 +12,7 @@
           length  - this attribute use to define column length
    * @GeneratedValue(strategy = GenerationType.AUTO) - id field is unique and auto generated value. auto generated field define using this annotation. 
 
-ex -{ 
+ex - 
 
    @Entity
    @Table(name = "SECTOR")
@@ -47,4 +47,3 @@ ex -{
 		this.name = name;
 	} 
    }
-}
