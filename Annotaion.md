@@ -13,7 +13,7 @@
    * @GeneratedValue(strategy = GenerationType.AUTO) - id field is unique and auto generated value. auto generated field define using this annotation. 
 
 ex - 
-
+;
    @Entity
    @Table(name = "SECTOR")
    public class Sector {
