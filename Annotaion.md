@@ -11,3 +11,38 @@
           nullable - this can be used to define nullabel or not 
           length  - this attribute use to define column length
    * @GeneratedValue(strategy = GenerationType.AUTO) - id field is unique and auto generated value. auto generated field define using this annotation. 
+
+ex - 
+   @Entity
+   @Table(name = "SECTOR")
+   public class Sector {
+       private int id;
+       private String code;
+       private String name;
+
+      @Id
+	@Column(name = "ID", unique = true, nullable = false)
+	@GeneratedValue(strategy = GenerationType.AUTO)
+	public int getId() {
+		return id;
+	}
+	public void setId(int id) {
+		this.id = id;
+	}
+	
+	@Column(name = "CODE", nullable = false, length = 30)
+	public String getCode() {
+		return code;
+	}
+	public void setCode(String code) {
+		this.code = code;
+	}
+	
+	@Column(name = "NAME", nullable = false, length = 100)
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	} 
+   }
