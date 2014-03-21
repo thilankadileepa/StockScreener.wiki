@@ -9,4 +9,5 @@ http://www.beingjavaguys.com/2013/08/spring-maven-web-application-in-eclipse.htm
 
 **spring form tag**
 http://www.dzone.com/tutorials/java/spring/spring-form-tags-1.html
+http://www.mkyong.com/spring-mvc/spring-mvc-form-handling-example/
 
