@@ -1,1 +1,1 @@
-Welcome to the StockScreener wiki!
+This is Stock analyzing tool..
