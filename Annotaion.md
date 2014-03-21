@@ -16,8 +16,7 @@ ex -
 
 ***
 
-
-   @Entity
+`@Entity
    @Table(name = "SECTOR")
    public class Sector {
        private int id;
@@ -49,4 +48,5 @@ ex -
 	public void setName(String name) {
 		this.name = name;
 	} 
-   }
+   }`
+   
