@@ -49,3 +49,13 @@ ex -
 		this.name = name;
 	} `
 `   }`
+
+2. One to Many relationship
+   * One side mapping annotation 
+
+   `@OneToMany(mappedBy = "company")`
+
+   * Many side mapping annotation 
+
+   `@ManyToOne
+    @JoinColumn(name = "SECTOR_ID")`
